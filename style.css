@@ -1,0 +1,30 @@
+.container{
+    
+     display: flex; 
+            align-items: flex-start;
+            gap: 20px; 
+}
+img{
+    display: flex;
+  
+    margin: 0px 130px 0px 270px;
+}
+
+.cont{
+    margin-bottom: 30px;
+}
+P{
+    color: chartreuse;
+    font-size: 16px;
+}
+h2{
+    color: red;
+    text-decoration: underline;
+}
+.box {
+    border: 2px solid black;
+            width: 600px;
+            padding: 20px;
+            margin: 30px auto; 
+            background-color: #fff;
+}
